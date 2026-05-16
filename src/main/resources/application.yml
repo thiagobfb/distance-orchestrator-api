@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+services:
+  cep:
+    base-url: http://3.136.27.29:8080
+
+  geocoding:
+    base-url: http://44.197.186.194:8080
+
+  distance:
+    base-url: http://3.136.27.29:8080
